@@ -1,0 +1,7 @@
+# Python & IDE clutter
+__pycache__/
+*.pyc
+.venv/
+.history/
+.vscode/
+*.db

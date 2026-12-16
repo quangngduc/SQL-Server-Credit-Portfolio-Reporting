@@ -1,0 +1,4 @@
+dpd_bucket,accounts,ead_m,rw_pct,rwa_m,rwa_share_pct,expected_loss_m
+0M_Current,23182,1239.66,75,929.74,70.12,147.52
+1M_Overdue,3688,100.68,100,100.68,7.59,29.1
+2M+_PastDue,3130,197.04,150,295.56,22.29,117.24

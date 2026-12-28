@@ -40,7 +40,7 @@ erDiagram
 
 ---
 
-## Executive Highlights & Key Insights
+## Highlights & Key Insights
 
 1. **Loan Tape Data Quality (Q1):** All **30,000 accounts** pass uniqueness and risk-weight mapping checks (`0` duplicates, `0` unmapped buckets). Flooring **590 overpaid (negative-balance)** accounts at zero yields a clean **Total EAD of NT$ 1,537.38M**.
 2. **Disproportionate RWA Consumption by Past-Due Accounts (Q3):** Although `2M+_PastDue` accounts represent only **10.4% of accounts** (3,130 / 30,000), their 150% risk weight causes them to absorb **22.29% of Total Credit RWA** (NT$ 295.56M) and **39.9% of Total Expected Loss** (NT$ 117.24M).
@@ -49,7 +49,7 @@ erDiagram
    - **Base Case:** RWA = **NT$ 1,325.99M** → **CAR = 10.94%** (`+0.44%` buffer — **PASS**)
    - **Adverse (`1M → 150% RW`):** RWA = **NT$ 1,376.33M** → **CAR = 10.54%** (`+0.04%` buffer — **PASS**, near breach)
    - **Severe (Migration + Cured Downgrade):** RWA = **NT$ 1,457.11M** (+9.9% RWA) → **CAR = 9.95%** (`-0.55%` shortfall — **BREACH**)
-5. **Single-Name Watchlist Alert (Q6):** Among the top 10 largest `2M+_PastDue` accounts (EAD NT$ 520k–614k), **8 out of 10 defaulted the next month** and **7 out of 10 had already breached their stated credit limit**.
+5. **Single-Name Watchlist Alert (Q6):** Among the top 10 largest `2M+_PastDue` accounts (EAD NT$ 520k–614k), **7 out of 10 defaulted the next month** and **7 out of 10 had already breached their stated credit limit**.
 
 ---
 

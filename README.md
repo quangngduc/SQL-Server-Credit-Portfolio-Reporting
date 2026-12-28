@@ -1,6 +1,6 @@
 # Credit Portfolio Reporting with SQL Server
 
-Python loads 30,000 [UCI credit card accounts](https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients) into SQL Server. [T-SQL](queries.sql) cleans the data and compares risk-adjusted returns by credit limit and payment status across three tables: `raw_credit`, `clean_credit` and `risk_report`.
+I loads 30,000 [UCI credit card accounts](https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients) into SQL Server. [T-SQL](queries.sql) cleans the data and compares risk-adjusted returns by credit limit and payment status across three tables: `raw_credit`, `clean_credit` and `risk_report`.
 
 ## Results
 

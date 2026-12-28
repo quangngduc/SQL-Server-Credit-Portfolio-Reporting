@@ -1,4 +1,0 @@
-scenario,total_rwa_m,reg_capital_m,car_pct,buffer_vs_10_5_pct,status
-Base Case,1325.99,145.0,10.94,0.44,PASS
-Adverse (1M -> 150% RW),1376.33,145.0,10.54,0.04,PASS
-Severe (Migration + Cured Downgrade),1457.11,145.0,9.95,-0.55,BREACH
